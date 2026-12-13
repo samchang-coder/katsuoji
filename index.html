@@ -25,23 +25,24 @@ header p{margin:0;opacity:.92;font-size:15px}
 .sum span{background:rgba(255,255,255,.18);border-radius:999px;padding:5px 12px;font-size:14px;font-weight:500}
 </style>
 <header><div class="wrap">
-<h1>四季酒店 → 勝尾寺</h1>
-<p>大阪四季酒店（堂島）搭電車＋公車到箕面勝尾寺，全程約 1 小時 15 分</p>
+<h1>四季酒店 ⇄ 勝尾寺</h1>
+<p>大阪四季酒店（堂島）搭電車＋公車往返箕面勝尾寺，單程約 1 小時 15 分</p>
 <div class="sum" id="sum"><span>約 1 小時 14 分</span><span>¥1,490</span><span>不用換地鐵</span></div>
 </div></header>
 
 <style>
 .tabs{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
 .tabs .wrap{display:flex;gap:8px;padding-top:12px;padding-bottom:12px}
-.tabs button{flex:1;min-height:48px;border:2px solid var(--line);background:var(--card);color:var(--ink);border-radius:12px;font:700 16px "Noto Sans TC",sans-serif;cursor:pointer}
+.tabs button{flex:1;min-height:48px;padding:4px 2px;border:2px solid var(--line);background:var(--card);color:var(--ink);border-radius:12px;font:700 16px "Noto Sans TC",sans-serif;cursor:pointer}
 .tabs button small{display:block;font-weight:400;font-size:13px;color:var(--mute)}
 .tabs button[aria-selected=true]{border-color:var(--ink);background:var(--ink);color:var(--bg)}
 .tabs button[aria-selected=true] small{color:inherit;opacity:.8}
 .tabs button:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
 </style>
 <nav class="tabs"><div class="wrap" role="tablist">
-<button role="tab" id="t-a" aria-selected="true" data-r="a">推薦：梅田直達<small>最簡單</small></button>
-<button role="tab" id="t-b" aria-selected="false" data-r="b">JR 版<small>便宜 ¥120・多轉一次</small></button>
+<button role="tab" id="t-a" aria-selected="true" data-r="a">去程<small>梅田直達・推薦</small></button>
+<button role="tab" id="t-b" aria-selected="false" data-r="b">去程 JR 版<small>便宜 ¥120</small></button>
+<button role="tab" id="t-c" aria-selected="false" data-r="c">回程<small>回酒店</small></button>
 </div></nav>
 
 <style>
@@ -71,6 +72,7 @@ header p{margin:0;opacity:.92;font-size:15px}
 <main class="wrap">
 <p class="note" style="margin-top:18px">時間以 Google Maps 查到的平日上午班次為例，出發前請在 Google Maps 再確認一次。</p>
 
+<!-- 路線 A -->
 <section class="route" id="r-a">
 
 <div class="st stop"><div class="t">10:15</div><div class="rail"><div class="dot"></div></div><div class="b">
@@ -129,6 +131,7 @@ header p{margin:0;opacity:.92;font-size:15px}
 </div></div>
 </section>
 
+<!-- 路線 B -->
 <section class="route" id="r-b" hidden>
 
 <div class="st stop"><div class="t">10:11</div><div class="rail"><div class="dot"></div></div><div class="b">
@@ -202,6 +205,60 @@ header p{margin:0;opacity:.92;font-size:15px}
 <a class="map" href="https://www.google.com/maps/search/?api=1&query=Katsuoji&query_place_id=ChIJtX8053n5AGARND16wXHGXg0">在 Google Maps 開啟</a>
 </div></div>
 </section>
+
+<!-- 回程 -->
+<section class="route" id="r-c" hidden>
+<p class="note">回程以下午 2:20 的公車為例。勝尾寺直達公車大約每 30 分鐘一班，平日傍晚 5 點左右就收班，別待太晚。</p>
+
+<div class="st stop"><div class="t">14:19</div><div class="rail"><div class="dot"></div></div><div class="b">
+<h3>勝尾寺出發</h3>
+<p>走 1 分鐘到門口的「勝尾寺」公車站</p>
+<a class="map" href="https://www.google.com/maps/search/?api=1&query=Katsuoji&query_place_id=ChIJtX8053n5AGARND16wXHGXg0">在 Google Maps 開啟</a>
+</div></div>
+
+<div class="st stop"><div class="t">14:20</div><div class="rail"><div class="dot" style="border-color:var(--bus)"></div></div><div class="b">
+<h3>勝尾寺公車站</h3>
+<span class="warn">直達末班車約 17:05（平日），請先確認</span>
+</div></div>
+
+<div class="st ride" style="--c:var(--bus)"><div class="t"></div><div class="rail"></div><div class="b">
+<span class="badge">阪急巴士 30 系統</span>
+<ul>
+<li>往 <b>箕面萱野站</b>，坐到終點</li>
+<li>約 21 分鐘｜下一班 14:50、15:20</li>
+<li>單程 ¥800，可用 ICOCA／Suica</li>
+</ul>
+</div></div>
+
+<div class="st stop"><div class="t">14:41</div><div class="rail"><div class="dot" style="border-color:var(--bus)"></div></div><div class="b">
+<h3>箕面萱野站下車</h3>
+<p>走進車站，到地鐵 1／2 號月台</p>
+<a class="map" href="https://www.google.com/maps/search/?api=1&query=Minoh-kayano%20Station&query_place_id=ChIJf2iZ5bL7AGARkuPQia0vWyk">在 Google Maps 開啟</a>
+</div></div>
+
+<div class="st ride" style="--c:var(--red)"><div class="t">14:51</div><div class="rail"></div><div class="b">
+<span class="badge">御堂筋線（紅色）</span>
+<ul>
+<li>箕面萱野是起點站，上哪班都可以</li>
+<li>江坂站 <b>不用下車</b>，繼續坐</li>
+<li>在 <b>梅田站</b> 下車，約 24 分鐘</li>
+</ul>
+</div></div>
+
+<div class="st stop"><div class="t">15:15</div><div class="rail"><div class="dot" style="border-color:var(--red)"></div></div><div class="b">
+<h3>梅田站下車</h3>
+<a class="map" href="https://www.google.com/maps/search/?api=1&query=Umeda%20Station&query_place_id=ChIJn4vpbZLmAGARowXiCNcGP94">在 Google Maps 開啟</a>
+</div></div>
+
+<div class="st walk"><div class="t"></div><div class="rail"></div><div class="b">
+<p>🚶 走路約 10–15 分鐘回酒店（不想走可在大阪站前搭市巴士 53 號到渡邊橋）</p>
+</div></div>
+
+<div class="st stop"><div class="t">15:30</div><div class="rail"><div class="dot" style="background:var(--red);border-color:var(--red)"></div></div><div class="b">
+<h3>回到大阪四季酒店 🏨</h3>
+<a class="map" href="https://www.google.com/maps/dir/?api=1&origin=Katsuoji&origin_place_id=ChIJtX8053n5AGARND16wXHGXg0&destination=Four%20Seasons%20Hotel%20Osaka&destination_place_id=ChIJueXXyXznAGARAkI6vy8XhEE&travelmode=transit">用 Google Maps 導航回程</a>
+</div></div>
+</section>
 </main>
 
 <style>
@@ -221,16 +278,16 @@ header p{margin:0;opacity:.92;font-size:15px}
 <li>勝尾寺的公車是 <b>8 號乘車處、30 系統</b>，Google Maps 有時會顯示別班車，認這兩個就對了。</li>
 <li>公車只收交通 IC 卡（ICOCA、Suica）或現金，上車前先確認卡片餘額。</li>
 <li>勝尾寺入山費成人 ¥500，不收信用卡；平日、週日 8:00–17:00，週六到 18:00。</li>
-<li>回程公車班次不多，到了先看好末班車時間。</li>
+<li>回程直達公車平日傍晚 5 點左右收班，勝尾寺也是 17:00 關門，最晚 16:30 前往公車站。</li>
 <li>3–4 人同行的話，箕面萱野站外也可以直接搭計程車上山。</li>
 </ul>
 </div></section>
 
 <script>
 {
-  const info={a:['約 1 小時 14 分','¥1,490','不用換地鐵'],b:['約 1 小時 12 分','¥1,370','新大阪轉一次']};
+  const info={a:['約 1 小時 14 分','¥1,490','不用換地鐵'],b:['約 1 小時 12 分','¥1,370','新大阪轉一次'],c:['約 1 小時 10 分','約 ¥1,280','公車末班約 17:05']};
   const show=r=>{
-    for(const k of ['a','b']){
+    for(const k of ['a','b','c']){
       document.getElementById('r-'+k).hidden=k!==r;
       document.getElementById('t-'+k).setAttribute('aria-selected',k===r);
     }
