@@ -32,7 +32,7 @@ header p{margin:0;opacity:.92;font-size:15px}
 
 <style>
 .tabs{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
-.tabs .wrap{display:flex;gap:8px;padding-top:12px;padding-bottom:12px}
+.tabs .wrap{display:flex;gap:6px;padding-top:12px;padding-bottom:12px}
 .tabs button{flex:1;min-height:48px;padding:4px 2px;border:2px solid var(--line);background:var(--card);color:var(--ink);border-radius:12px;font:700 16px "Noto Sans TC",sans-serif;cursor:pointer}
 .tabs button small{display:block;font-weight:400;font-size:13px;color:var(--mute)}
 .tabs button[aria-selected=true]{border-color:var(--ink);background:var(--ink);color:var(--bg)}
@@ -40,9 +40,10 @@ header p{margin:0;opacity:.92;font-size:15px}
 .tabs button:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
 </style>
 <nav class="tabs"><div class="wrap" role="tablist">
-<button role="tab" id="t-a" aria-selected="true" data-r="a">去程<small>梅田直達・推薦</small></button>
-<button role="tab" id="t-b" aria-selected="false" data-r="b">去程 JR 版<small>便宜 ¥120</small></button>
+<button role="tab" id="t-a" aria-selected="true" data-r="a">去程<small>推薦</small></button>
+<button role="tab" id="t-b" aria-selected="false" data-r="b">去程<small>JR 版</small></button>
 <button role="tab" id="t-c" aria-selected="false" data-r="c">回程<small>回酒店</small></button>
+<button role="tab" id="t-d" aria-selected="false" data-r="d">回程<small>去道頓堀</small></button>
 </div></nav>
 
 <style>
@@ -264,6 +265,64 @@ header p{margin:0;opacity:.92;font-size:15px}
 <a class="map" href="https://www.google.com/maps/dir/?api=1&origin=Katsuoji&origin_place_id=ChIJtX8053n5AGARND16wXHGXg0&destination=Four%20Seasons%20Hotel%20Osaka&destination_place_id=ChIJueXXyXznAGARAkI6vy8XhEE&travelmode=transit">用 Google Maps 導航回程</a>
 </div></div>
 </section>
+
+<!-- 回程去道頓堀 -->
+<section class="route" id="r-d" hidden>
+<p class="note">以下午 2:20 的公車為例。公車約每 30 分鐘一班（14:50、15:20、15:50…），走法都一樣；直達末班約 17:05。</p>
+
+<div class="st stop"><div class="t">14:19</div><div class="rail"><div class="dot"></div></div><div class="b">
+<h3>勝尾寺出發</h3>
+<p>走 1 分鐘到門口的「勝尾寺」公車站</p>
+</div></div>
+
+<div class="st stop"><div class="t">14:20</div><div class="rail"><div class="dot" style="border-color:var(--bus)"></div></div><div class="b">
+<h3>勝尾寺公車站</h3>
+</div></div>
+
+<div class="st ride" style="--c:var(--bus)"><div class="t"></div><div class="rail"></div><div class="b">
+<span class="badge">阪急巴士 30 系統</span>
+<ul>
+<li>往 <b>箕面萱野站</b>，坐到終點</li>
+<li>約 21 分鐘｜單程 ¥800</li>
+</ul>
+<a class="map" href="https://mb.jorudan.co.jp/os/norikae.cgi?p=0&c=30&incs=utf8&e=B%2d%e5%8b%9d%e5%b0%be%e5%af%ba%e3%80%94%e9%98%aa%e6%80%a5%e3%83%90%e3%82%b9%e3%80%95&r=%e5%8c%97%e6%91%82%e9%9c%8a%e5%9c%92%e7%b7%9a%ef%bc%93%ef%bc%90%e7%b3%bb%e7%b5%b1%ef%bc%bb%e7%9b%b4%e8%a1%8c%ef%bc%bd%e3%80%94%e9%98%aa%e6%80%a5%e3%83%90%e3%82%b9%e3%80%95&este=%e5%8b%9d%e5%b0%be%e5%af%ba%e3%80%94%e9%98%aa%e6%80%a5%e3%83%90%e3%82%b9%e3%80%95&dn=%e7%ae%95%e9%9d%a2%e8%90%b1%e9%87%8e%e9%a7%85%e3%80%94%e9%98%aa%e6%80%a5%e3%83%90%e3%82%b9%e3%80%95&hint=0">🕒 查公車時刻表（勝尾寺 → 箕面萱野）</a>
+</div></div>
+
+<div class="st stop"><div class="t">14:41</div><div class="rail"><div class="dot" style="border-color:var(--bus)"></div></div><div class="b">
+<h3>箕面萱野站下車</h3>
+<p>走進車站，到地鐵 1／2 號月台</p>
+</div></div>
+
+<div class="st ride" style="--c:var(--red)"><div class="t">14:51</div><div class="rail"></div><div class="b">
+<span class="badge">御堂筋線（紅色）</span>
+<ul>
+<li>坐到 <b>なんば（難波）</b> 站下車</li>
+<li>經過江坂、梅田都 <b>不用換車</b></li>
+<li>約 30 分鐘｜¥530</li>
+</ul>
+</div></div>
+
+<div class="st stop"><div class="t">15:23</div><div class="rail"><div class="dot" style="border-color:var(--red)"></div></div><div class="b">
+<h3>難波站下車</h3>
+<p>從 <b>14 號出口</b> 出站</p>
+<a class="map" href="https://www.google.com/maps/search/?api=1&query=Namba%20Station%20Osaka%20Metro">在 Google Maps 開啟</a>
+</div></div>
+
+<div class="st walk"><div class="t"></div><div class="rail"></div><div class="b">
+<p>🚶 往北走約 9 分鐘</p>
+</div></div>
+
+<div class="st stop"><div class="t">15:32</div><div class="rail"><div class="dot" style="background:var(--red);border-color:var(--red)"></div></div><div class="b">
+<h3>抵達道頓堀 🦀</h3>
+<p>固力果跑跑人看板一帶</p>
+<a class="map" href="https://www.google.com/maps/dir/?api=1&origin=Katsuoji&origin_place_id=ChIJtX8053n5AGARND16wXHGXg0&destination=Dotonbori%20Osaka&travelmode=transit">用 Google Maps 導航</a>
+</div></div>
+
+<div class="st walk"><div class="t"></div><div class="rail"></div><div class="b">
+<p><b>晚上回酒店：</b>難波站搭御堂筋線往千里中央／箕面萱野方向，坐到梅田（約 8 分鐘），再走 10–15 分鐘回四季酒店。</p>
+<a class="map" href="https://www.google.com/maps/dir/?api=1&origin=Dotonbori%20Osaka&destination=Four%20Seasons%20Hotel%20Osaka&destination_place_id=ChIJueXXyXznAGARAkI6vy8XhEE&travelmode=transit">導航回酒店</a>
+</div></div>
+</section>
 </main>
 
 <style>
@@ -291,9 +350,9 @@ header p{margin:0;opacity:.92;font-size:15px}
 
 <script>
 {
-  const info={a:['約 1 小時 14 分','¥1,490','不用換地鐵'],b:['約 1 小時 12 分','¥1,370','新大阪轉一次'],c:['約 1 小時 10 分','約 ¥1,280','公車末班約 17:05']};
+  const info={a:['約 1 小時 14 分','¥1,490','不用換地鐵'],b:['約 1 小時 12 分','¥1,370','新大阪轉一次'],c:['約 1 小時 10 分','約 ¥1,280','公車末班約 17:05'],d:['約 1 小時 13 分','¥1,330','不用換地鐵']};
   const show=r=>{
-    for(const k of ['a','b','c']){
+    for(const k of ['a','b','c','d']){
       document.getElementById('r-'+k).hidden=k!==r;
       document.getElementById('t-'+k).setAttribute('aria-selected',k===r);
     }
